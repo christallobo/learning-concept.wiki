@@ -37,3 +37,9 @@
 1. key-value pair
 2. embedding JSON object (nested JSON)
 3. Array
+
+<br>
+
+## JSON vs BSON
+<p>JSON -> JavaScript Object Notation (human and machine)</p>
+<p>BSON -> Binary JSON (machine)</p>
