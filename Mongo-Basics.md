@@ -1,0 +1,12 @@
+# Overview
+<p>No SQL -> Not only SQL</p>
+<p>CAP Theorem is used in NOSQL.</p>
+<p>CAP - Consistency, Availability, Partition Tolerance</p>
+<br>
+
+## Types of NoSQL Databases:
+1. Relational Database: Oracle, MySQL, Postgres, SQL Server, Maria DB
+2. Document Database: MongoDB, Couch DB
+3. Key-value database: Redis, DynamoDB
+4. Wide-Column stores: Cassandra, HBase
+5. Graph Database: Neo4j, Janus Graph
