@@ -32,6 +32,7 @@
 |index       |index               |
 
 <br> 
+
 ## JSON 3 key components
 1. key-value pair
 2. embedding JSON object (nested JSON)
