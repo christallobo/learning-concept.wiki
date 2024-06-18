@@ -20,4 +20,19 @@
 * High availability
 * Horizontal scalability
 * Multiple storage engine
+<br>
 
+## SQL Term vs MongoDB Term
+| SQL Term   | MongoDB Term       |
+|------------|--------------------|
+|Database    |Database            |
+|Table       |Collection          |
+|Row         |JSON/BSON document  |
+|Column      |Field               |
+|index       |index               |
+
+<br> 
+## JSON 3 key components
+1. key-value pair
+2. embedding JSON object (nested JSON)
+3. Array
