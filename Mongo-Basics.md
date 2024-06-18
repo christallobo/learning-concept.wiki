@@ -10,6 +10,7 @@
 3. Key-value database: Redis, DynamoDB
 4. Wide-Column stores: Cassandra, HBase
 5. Graph Database: Neo4j, Janus Graph
+<br>
 
 ## Why use MongoDB?
 * Open source and free -> cloud DB Atlas
