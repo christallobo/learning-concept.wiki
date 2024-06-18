@@ -1,4 +1,4 @@
-## Overview
+# Overview
 <p>No SQL -> Not only SQL</p>
 <p>CAP Theorem is used in NOSQL.</p>
 <p>CAP - Consistency, Availability, Partition Tolerance</p>
@@ -10,3 +10,13 @@
 3. Key-value database: Redis, DynamoDB
 4. Wide-Column stores: Cassandra, HBase
 5. Graph Database: Neo4j, Janus Graph
+
+## Why use MongoDB?
+* Open source and free -> cloud DB Atlas
+* Document database -> uses JSON/BSON
+* High performance
+* Rich query language
+* High availability
+* Horizontal scalability
+* Multiple storage engine
+
