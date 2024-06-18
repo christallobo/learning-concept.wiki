@@ -52,3 +52,101 @@
 <p>R - Read or find -> db.collection.find()</p>
 <p>U - Update -> db.collection.updateOne()</p>
 <p>D - Delete -> db.collection.deleteOne()</p>
+
+<br>
+
+## CRUD Operations: Creating Objects
+<p>db.collection.insertOne()</p>
+<p>db.collection.insertMany()</p>
+
+### Commands Used for Creating Objects
+1. Connect MongoDB Atlas
+```
+mongo "mongodb://<url for mongoDB Atlas>" --username <username> --password <password>
+```
+<br>
+
+2. db connection to atlas 
+```
+db
+```
+<br>
+
+3. list of available DB
+```
+show dbs
+```
+<br>
+
+4. Create DB
+> ```
+> USE sqlauthoritiesNew
+> ```
+> uncaught error because we should use lowercase
+> <br>
+
+> ```
+> use sqlauthoritiesNew
+> ```
+> switched to db sqlauthoritiesNew
+> <br>
+
+> ```
+> show dbs
+> ```
+> sqlauthoritiesNew is not shown because we have just created the database and not created the collection
+> <br>
+
+> ```
+> db
+> ```
+> It will display sqlauthoritiesNew because it will remain in the transit phase or in memory till we create our collection or exit out
+> <br>
+
+5. creating a collection
+```
+db.createCollection("newusers")
+```
+<br>
+
+6. To display all collection in database
+```
+show collections
+```
+<br>
+
+7. insert data into Db
+```
+db.newusers.insertOne(
+{...}
+)
+```
+acknowledge -> related to write concern of replica set
+<br>
+
+8. To display all the collection content
+```
+db.newusers.find({})
+```
+or
+```
+db.newusers.find()
+```
+<br>
+
+9. organized format to diaplay
+```
+db.newusers.find().pretty()
+```
+<br>
+
+10. insert multiple document data into Db
+```
+db.newusers.insertMany(
+[
+{...}.
+{...}.
+{...}> > 
+]
+)
+```
