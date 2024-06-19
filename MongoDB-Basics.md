@@ -166,3 +166,14 @@ Find method supports many different query operators to filter data
 * Geospatial
 * Array
 * Bitwise
+
+[MongoDB Query and Query Operator](https://www.mongodb.com/docs/manual/reference/operator/query/)
+
+<br>
+
+### Query Projection
+Specifies the fields to return in the documents that match the query filter. Projection means which field we are going to return in the result.
+- 1 or true: include the field
+- 0 or false: exclude the field
+
+_id need not be specified. It is always included in the result.
