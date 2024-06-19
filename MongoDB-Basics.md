@@ -234,5 +234,11 @@ db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).s
 
 ## CRUD Operations: Updating and Deleting Objects
 
-
+### Write Concern
+Level of acknowledgement requested from MongoDB for write operations
+* w:1-Ack from primary
+* w:0- Noack
+* w:(n)-Primary+(n-1)secondary
+* w:majority
+*wtimeout:Time limit to prevent writw operations from mblocking indefinitely 
 
