@@ -229,3 +229,9 @@ db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).s
 ```
 db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).sort({title:-1}).readConcern("linearizable").maxTimeMS(10000)
 ```
+
+<br>
+## CRUD Operations: Updating and Deleting Objects
+
+
+
