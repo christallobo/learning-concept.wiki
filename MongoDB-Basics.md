@@ -188,4 +188,44 @@ Allows to control the consistency and isolation properties of the data read from
 - Linearizable: The query returns data that reflects all successful majority-acknowledged writes that completed to the start of the read operation.
 - snapshot: This read concern is for use with multi-document transactions. If the transaction is not part of a casually consistent session, upon transaction commit with write concerned majority, the transaction operations are guaranteed to have read from a snapshot of majority-committed data.
 
-
+### Commands used for Retrieving Data
+* Retrieve all the data from the collection which is displayed without order
+```
+db.movies.find({})
+```
+* Retrieve all the data from the collection which is displayed with order
+```
+db.movies.find({}).pretty()
+```
+* Retrieve only the document whose runtime is 11
+```
+db.movies.find({runtime:11}).pretty()
+```
+* Retrieve only the document whose runtime is 11 and limit the document to 3
+```
+db.movies.find({runtime:11}).pretty().limit(3)
+```
+* Retrieve only the document whose runtime is 11 and projection to 3 field(only we want see 3 field)
+```
+db.movies.find({runtime:11},{runtime:1,title:1,_id:0}).pretty().limit(3)
+```
+* Retrieve only the document whose runtime is 11 and projection to 3 field. By default _id is included even though we have not specified
+```
+db.movies.find({runtime:11},{runtime:1,title:1}).pretty().limit(3)
+```
+* Retrieve only the document whose runtime is 11 and projection to 5 document. Sort in ascending order of title
+```
+db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).sort({title:1})
+```
+* Retrieve only the document whose runtime is 11 and projection to 5 document. Sort in descending order of title
+```
+db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).sort({title:-1})
+```
+* Retrieve only the document whose runtime is 11 and projection to 5 document. Sort in descending order of title with read concern
+```
+db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).sort({title:-1}).readConcern("majority")
+```
+* Retrieve only the document whose runtime is 11 and projection to 5 document. Sort in descending order of title with read concern and with time limit
+```
+db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).sort({title:-1}).readConcern("linearizable").maxTimeMS(10000)
+```
