@@ -256,4 +256,26 @@ upsert:true
 - update on match of filter
 - insert no match of filter
 
-
+### Command for Updating document
+- Fetch the document based on the required critiria
+```
+db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).sort({title:-1})
+```
+- Update the title from old crocodile to new crocodile
+```
+db.movies.updateOne(
+   {title:{$eq:"The old crocodile"}},
+   {
+       $set:{title:"The new crocodile"}
+   }
+)
+```
+- Update the title from old crocodile to new crocodile and also updating the year
+```
+db.movies.updateOne(
+   {title:{$eq:"The old crocodile"}},
+   {
+       $set:{title:"The new crocodile",year:2022}
+   }
+)
+```
