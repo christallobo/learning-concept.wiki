@@ -149,3 +149,12 @@ db.newusers.insertMany(
    {...}
 ])
 ```
+
+<br>
+
+<hr>
+## CRUD Operations: Retrieving Objects
+<p> find operator accepts two parameter</p>
+* query
+* projection
+
