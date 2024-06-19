@@ -152,9 +152,17 @@ db.newusers.insertMany(
 
 <br>
 
-<hr>
 ## CRUD Operations: Retrieving Objects
-<p> find operator accepts two parameter</p>
+find operator accepts two parameter
 * query
 * projection
 
+### Query and Query Operator
+Find method supports many different query operators to filter data
+* Comparison
+* Logical
+* Element
+* Evaluation
+* Geospatial
+* Array
+* Bitwise
