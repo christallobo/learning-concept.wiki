@@ -279,3 +279,52 @@ db.movies.updateOne(
    }
 )
 ```
+<br>
+
+Update many
+- to find number of document whose year is 1988
+```
+db.movies.find({year:{$eq:1988}}).count()
+```
+- to find number of document whose year is 2025
+```
+db.movies.find({year:{$eq:2025}}).count()
+```
+- To update all the document whose is 1988 to 2025
+```
+db.movies.updateMany(
+   {year:{$eq:1988}},
+   {
+       $set:{"year":2025}
+   }
+)
+```
+- To update all the document whose is 1988 to 2025 and by using upsert
+```
+db.movies.updateMany(
+   {year:{$eq:1988}},
+   {
+       $set:{"year":2025}
+   },
+   {upsert:true}
+)
+```
+- To update all the document whose is 1988 to 2025 and by using upsert, write concern
+```
+db.movies.updateMany(
+   {runtime:{$eq:1122}},
+   {
+       $set:{"title": "My Super Funny Title,"year":2020, "awards.wins":9}
+   },
+   {upsert:true, w:"majority", wtimeout:1000}
+)
+```
+- ReplaceOne : replaces entire document
+```
+db.movies.replaceOne(
+   {runtime:{$eq:1122}},
+   {
+       {runtime:1122, "NoTitle": "REplace One Example", "NEw year":2020, "awards.losts":5}
+   }
+)
+```
