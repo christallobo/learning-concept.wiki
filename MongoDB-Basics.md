@@ -177,3 +177,15 @@ Specifies the fields to return in the documents that match the query filter. Pro
 - 0 or false: exclude the field
 
 _id need not be specified. It is always included in the result.
+
+<br>
+
+### Read Concern
+Allows to control the consistency and isolation properties of the data read from replica sets and replica set shards
+- Local: the query returns data from the instance with no guarantee that the data has been written to a majority of the replica set members. The data which we are reading might be rolled back in future. It is default when we are reading from the primary replica set.
+- Available: the query returns data from the instance with no guarantee that the data has been written to a majority of the replica set members. The data which we are reading might be rolled back in future. It is default when we are reading from the secondary replica set.
+- Majority: It is default for all the fixed operators if you don not specify any read concerns.
+- Linearizable: The query returns data that reflects all successful majority-acknowledged writes that completed to the start of the read operation.
+- snapshot: This read concern is for use with multi-document transactions. If the transaction is not part of a casually consistent session, upon transaction commit with write concerned majority, the transaction operations are guaranteed to have read from a snapshot of majority-committed data.
+
+
