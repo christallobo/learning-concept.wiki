@@ -231,6 +231,7 @@ db.movies.find({runtime:{$eq:11}},{runtime:1,title:1,_id:0}).pretty().limit(5).s
 ```
 
 <br>
+
 ## CRUD Operations: Updating and Deleting Objects
 
 
