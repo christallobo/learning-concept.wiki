@@ -328,3 +328,29 @@ db.movies.replaceOne(
    }
 )
 ```
+
+### Delete Operation
+- All write operations in MongoDB are atomic on the level of a single document
+- Delete does not indexes
+
+### Command for Delete Operation
+- delete the document where runtime is 25
+```
+db.mnovies.deleteOne({runtime:25})
+```
+- delete the all document where runtime is 25
+```
+db.mnovies.deleteMany({runtime:25})
+```
+- remove the document where runtime is 35. It has two parameter. 2nd parameter tells us that remove single document from a collection
+```
+db.mnovies.remove({runtime:35},true)
+```
+- remove all the document where runtime is 35
+```
+db.mnovies.remove({runtime:35})
+```
+- remove all the document from the collection
+```
+db.mnovies.remove({})
+```
