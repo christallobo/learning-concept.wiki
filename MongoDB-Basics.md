@@ -144,9 +144,8 @@ db.newusers.find().pretty()
 ```
 db.newusers.insertMany(
 [
-{...}.
-{...}.
-{...}> > 
-]
-)
+   {...},
+   {...},
+   {...}
+])
 ```
