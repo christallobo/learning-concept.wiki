@@ -247,5 +247,13 @@ Level of acknowledgement requested from MongoDB for write operations
 * db.collection.updateMany()
 * db.collection.replaceOnce()
 
+Important note on Update Operation
+- Atomic on the level of a single document
+- _id field cannot be replaced with different value
+- $set creates field if not already existing 
+
+upsert:true
+- update on match of filter
+- insert no match of filter
 
 
