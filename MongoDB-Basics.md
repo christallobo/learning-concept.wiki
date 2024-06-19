@@ -240,5 +240,12 @@ Level of acknowledgement requested from MongoDB for write operations
 * w:0- Noack
 * w:(n)-Primary+(n-1)secondary
 * w:majority
-*wtimeout:Time limit to prevent writw operations from mblocking indefinitely 
+* wtimeout:Time limit to prevent writw operations from mblocking indefinitely 
+
+### Update Operartion
+* db.collection.updateOne()
+* db.collection.updateMany()
+* db.collection.replaceOnce()
+
+
 
